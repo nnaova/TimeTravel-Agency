@@ -1,0 +1,167 @@
+Concept global de marque
+TimeTravel Agency — Luxury Temporal Travel
+
+ADN visuel commun
+
+Voyage haut de gamme, pas musée
+
+Regard cinématographique, immersif, émotionnel
+
+Esthétique National Geographic x campagne de luxe
+
+Même “caméra mentale” pour les 3 époques
+
+Constantes visuelles (à ne jamais changer)
+
+Golden hour lighting
+
+Color grading cinéma (teal & gold très subtil)
+
+Profondeur de champ marquée
+
+Angle légèrement immersif (à hauteur humaine)
+
+Aucun look illustration / fantasy cheap
+
+PROMPT TEMPLATE MAÎTRE (à réutiliser partout)
+[ÉPOQUE / DESTINATION],
+cinematic travel photography, luxury time travel campaign,
+golden hour lighting, soft atmospheric haze,
+professional cinematic color grading,
+shot on medium format camera,
+shallow depth of field, ultra realistic,
+National Geographic quality, aspirational mood,
+[ÉLÉMENTS SPÉCIFIQUES ÉPOQUE],
+vibrant but elegant colors, ultra detailed, 8K,
+no text, no logo, no illustration
+
+
+Ratio
+
+Hero : --ar 16:9
+
+Instagram : --ar 1:1
+
+Stories/Reels : --ar 9:16
+
+DESTINATION 1 — PARIS 1889
+Image Hero (16:9)
+Variation 1 – “Icône historique”
+Paris 1889, Exposition Universelle,
+cinematic travel photography, luxury time travel campaign,
+golden hour lighting, soft atmospheric haze,
+professional cinematic color grading,
+shot on medium format camera,
+shallow depth of field, ultra realistic,
+National Geographic quality, aspirational mood,
+Eiffel Tower under construction, iron structures,
+Belle Époque crowd in elegant 19th century fashion,
+horse-drawn carriages, Parisian architecture,
+warm sepia tones with gold highlights,
+vibrant but elegant colors, ultra detailed, 8K
+
+Variation 2 – “Point de vue humain”
+
+Caméra au niveau de la foule
+
+Tour Eiffel partiellement hors champ
+
+Plus émotionnel, moins carte postale
+
+Variation 3 – “Architecture héroïque”
+
+Eiffel Tower dominante
+
+Peu de personnages
+
+Focus structure métallique + lumière
+
+Déclinaisons
+
+1:1 → recadrage centré sur silhouettes + fer
+
+9:16 → verticalité de la Tour Eiffel accentuée
+
+DESTINATION 2 — CRÉTACÉ (-65M)
+Image Hero (16:9)
+Variation 1 – “Nature sauvage premium”
+Late Cretaceous period, 65 million years ago,
+cinematic travel photography, luxury time travel campaign,
+golden hour lighting, dramatic sky,
+professional cinematic color grading,
+shot on medium format camera,
+shallow depth of field, ultra realistic,
+National Geographic quality, aspirational mood,
+Tyrannosaurus rex walking through prehistoric jungle,
+ferns, cycads, misty atmosphere,
+realistic dinosaur anatomy, subtle feather details,
+earthy greens and warm volcanic tones,
+vibrant but elegant colors, ultra detailed, 8K
+
+Variation 2 – “Scale & awe”
+
+Très large plan
+
+Dinos petits vs paysage immense
+
+Sens du vertige temporel
+
+Variation 3 – “Moment suspendu”
+
+Dino immobile
+
+Lumière rasante
+
+Brume + regard caméra indirect
+
+Déclinaisons
+
+1:1 → focus tête / texture peau
+
+9:16 → dinos + arbres géants (verticalité)
+
+DESTINATION 3 — FLORENCE 1504
+Image Hero (16:9)
+Variation 1 – “Renaissance vivante”
+Florence 1504, Italian Renaissance,
+cinematic travel photography, luxury time travel campaign,
+golden hour lighting, soft Renaissance atmosphere,
+professional cinematic color grading,
+shot on medium format camera,
+shallow depth of field, ultra realistic,
+National Geographic quality, aspirational mood,
+Florentine architecture, Duomo in background,
+citizens in Renaissance clothing,
+warm ochre stone, blue and gold accents,
+inspired by Botticelli and Michelangelo,
+vibrant but elegant colors, ultra detailed, 8K
+
+Variation 2 – “Art & humanisme”
+
+Personnage au premier plan
+
+Regard contemplatif
+
+Ville floutée derrière
+
+Variation 3 – “Architecture pure”
+
+Rue florentine
+
+Lumière rasante
+
+Peu de personnages
+
+Déclinaisons
+
+1:1 → visage ou détail textile
+
+9:16 → façades verticales + dôme
+
+LIVRABLE FINAL — PACK VISUEL
+
+✔️ 3 images Hero 16:9 (1 par destination)
+✔️ 3 déclinaisons 1:1 Instagram
+✔️ 3 déclinaisons 9:16 Stories/Reels
+✔️ 2–3 variations testées par destination
+✔️ Identité visuelle cohérente & premium

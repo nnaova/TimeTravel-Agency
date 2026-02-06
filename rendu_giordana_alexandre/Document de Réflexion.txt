@@ -1,0 +1,132 @@
+Document de Réflexion – Projet “Time Travel Luxury”
+1. Introduction
+
+L’objectif de l’exercice était de créer une campagne visuelle et vidéo autour de trois destinations temporelles :
+
+Paris 1889 – Exposition Universelle & Belle Époque
+
+Crétacé – Derniers jours des dinosaures
+
+Florence 1504 – Renaissance italienne
+
+Le projet comprenait :
+
+la création d’images hero et de leurs déclinaisons pour les réseaux sociaux,
+
+l’animation de ces images en vidéos courtes,
+
+le montage d’un teaser final de 15 à 20 secondes.
+
+2. Étape 1 : Création des images “Hero” et déclinaisons
+Démarche suivie
+
+Analyse détaillée du document de référence afin d’identifier les éléments historiques, visuels et artistiques propres à chaque destination.
+
+Définition d’un style de marque commun (Time Travel Luxury) pour assurer une cohérence esthétique entre des époques très différentes.
+
+Création d’un template de prompt unique servant de base à toutes les générations d’images.
+
+Rédaction de prompts spécifiques pour chaque destination et chaque format (16:9, 1:1, 9:16).
+
+Points faciles
+
+Définir une direction artistique claire et cohérente
+
+Rédiger des prompts détaillés et structurés
+
+Identifier rapidement les éléments visuels clés de chaque époque
+
+Difficultés rencontrées
+
+Trouver le bon équilibre entre fidélité historique et esthétique luxe contemporaine
+
+Maintenir une cohérence visuelle forte malgré des contextes temporels très différents
+
+Anticiper l’animation future lors de la création d’images statiques
+
+Rechercher et tester différents outils d’IA de génération d’images afin d’identifier ceux capables de produire un rendu qualitatif correspondant aux attentes, tout en restant accessibles gratuitement ou avec des limitations acceptables
+
+3. Étape 2 : Animation Image-to-Video (Exercice 3.1)
+Démarche suivie
+
+Sélection des mouvements de caméra les plus adaptés à chaque destination.
+
+Rédaction de prompts vidéo précis, décrivant le mouvement, le rythme et l’ambiance lumineuse.
+
+Tests de plusieurs variantes de mouvements pour comparer les rendus.
+
+Sélection des versions les plus cohérentes avec l’identité de marque.
+
+Points faciles
+
+Définir les intentions de mouvement et de narration
+
+Garder une continuité stylistique avec les images Hero
+
+Difficultés rencontrées
+
+Transformer une image fixe en mouvement fluide et crédible
+
+Ajuster la durée pour rester dans une fenêtre de 5 à 8 secondes
+
+Comparer et tester plusieurs outils d’IA de génération vidéo, dont les capacités, les limites et la qualité varient fortement
+
+Trouver des solutions sans abonnement payant, tout en conservant un rendu suffisamment cinématographique
+
+4. Étape 3 : Montage du teaser final (Exercice 3.2)
+Démarche suivie
+
+Définition d’une structure claire du teaser (accroche, montée en puissance, conclusion).
+
+Organisation des vidéos dans un ordre narratif logique.
+
+Ajout de transitions sobres et élégantes.
+
+Export du teaser final au format horizontal, sans audio.
+
+Points faciles
+
+Structurer le montage en séquences courtes et lisibles
+
+Choisir des transitions simples et efficaces
+
+Respecter les contraintes techniques (durée, format, absence de son)
+
+Difficultés rencontrées
+
+Ajuster précisément le rythme et le timing de chaque plan
+
+Harmoniser les différences de luminosité et de colorimétrie entre vidéos
+
+Obtenir une montée en tension (crescendo) sans l’aide de la musique
+
+Composer avec les contraintes techniques des outils gratuits, notamment en termes d’export, de résolution et de durée maximale
+
+5. Bilan global
+Ce qui a été le plus facile
+
+La conception des prompts et de la direction artistique
+
+La mise en place d’un univers cohérent sur plusieurs époques
+
+La structuration du teaser final
+
+Ce qui a été le plus difficile
+
+La recherche, la comparaison et les tests d’outils d’IA adaptés aux besoins du projet
+
+Trouver des solutions gratuites ou sans paiement, tout en respectant les exigences de qualité
+
+Adapter les prompts aux limites spécifiques de chaque outil
+
+Harmoniser l’ensemble (images, vidéos, montage) malgré des contraintes techniques variables
+
+Compétences développées
+
+Prompt engineering (image et vidéo)
+
+Direction artistique et cohérence de marque
+
+Capacité à sélectionner et évaluer des outils d’IA selon des contraintes budgétaires et techniques
+
+Gestion d’un projet créatif de bout en bout
